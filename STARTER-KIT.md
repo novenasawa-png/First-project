@@ -103,6 +103,8 @@ AI-assisted animation. Original characters.
 ## 6. Posting plan
 
 - **Audience: teens + general.** YouTube setting = "No, not made for kids" (correct for this audience).
+  Style: brainrot-style energy (fast cuts, loud captions, chaotic jokes) is fine. Do NOT aim at under-13:
+  no "kids" wording in titles/captions/hashtags, keep the drama/mystery/horror-lite mix, no copied meme characters.
 - 2 per day (Detroit time): **weekdays 4 PM + 7 PM** (kids/teens are in school at noon),
   **weekends 11 AM + 7 PM**.
 - Channels (via Buffer, free plan, max 10 scheduled posts): TikTok watchpixelplot1, YouTube Pixel Plot,
