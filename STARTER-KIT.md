@@ -102,7 +102,12 @@ AI-assisted animation. Original characters.
 
 ## 6. Posting plan
 
-- 2 per day: **12 PM + 7 PM** (local). Same videos on YouTube Shorts + TikTok (@NunuNest is a
+- **Audience: teens + general.** YouTube setting = "No, not made for kids" (correct for this audience).
+- 2 per day (Detroit time): **weekdays 4 PM + 7 PM** (kids/teens are in school at noon),
+  **weekends 11 AM + 7 PM**.
+- Channels (via Buffer, free plan, max 10 scheduled posts): TikTok watchpixelplot1, YouTube Pixel Plot,
+  Instagram watchpixelplot. Buffer free plan = no pinned first comment; add "Part 2?" comment by hand.
+- Old plan was: 12 PM + 7 PM (local). Same videos on YouTube Shorts + TikTok (@NunuNest is a
   store account, so make a **separate** TikTok for this).
 - TikTok can be scheduled in Metricool (Claude can do this once the videos exist).
 - Pinned comment on each: "Should Bix get a Part 2? 👇"
