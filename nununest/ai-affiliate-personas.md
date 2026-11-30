@@ -84,3 +84,25 @@ trending product -> AI model wears it -> animate -> post with Shop link.
   it varies by country, often 1k–5k). Until then, build followers with try-on videos.
 - Commissions often land after the return window (can be weeks).
 - Both accounts get verified with **your** real ID for payouts. That's normal.
+
+---
+
+## Product picks — week of Nov 30, 2026 (from public trackers, estimates)
+
+**Luna (women) — strong data:**
+1. Wirefree jelly bra (e.g. OEAK, full coverage) — #1 womenswear early Nov (Deviantly, Tokconnect)
+2. Shapewear (bodysuits, tummy control) — several on Tokconnect 30-day best sellers
+3. High-waisted leggings — one listing ~29.8k units, +57% (Tokconnect)
+4. High-waisted wide-leg pants (~$17) — 3.8k units in first 3 days (FastMoss new products)
+5. Oversized graphic tee — high engagement (Sellthetrend)
+Womenswear = #2 TikTok Shop US category, ~4.4M units/week, up ~21% vs October.
+
+**Marco (men) — weak data, no solid 2026 men's ranking found:**
+1. Men's hoodies — Black-Friday-tagged hoodie category shows 35.9k sold, 4.5★
+2. Men's joggers — named a category leader by TikTok Shop UK (2025)
+3. Workout hooded tank 2-packs — promoted in Black Friday listings
+4. Holiday gift items (cologne sets, wallets, watches) — December gift season
+Check the Affiliate Center for real numbers before picking.
+
+Try-on fit: pants, leggings, hoodies, joggers, tees work best. Bras/shapewear = careful,
+TikTok restricts suggestive content; show on-model in a modest way or skip.
