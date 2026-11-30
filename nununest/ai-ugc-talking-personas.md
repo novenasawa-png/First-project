@@ -126,3 +126,21 @@ Notice: no "I've worn this for months." The AI says what's TRUE (sales, reviews,
 - Higgsfield: you have **1,200 credits** (Plus plan). Seedance/Marketing Studio cost more
   per video than Kling 2.6. Test 2–3 videos first and check the credit cost on screen.
 - ChatGPT Plus for images. CapCut free works.
+
+---
+
+## Viral products — late Nov 2026 (free trackers, estimates)
+
+| Product | Numbers | Best account |
+|---|---|---|
+| medicube Zero Pore Pads | ~97k units Nov 16–22; $6.8M/30 days | Sofia (talking) |
+| medicube NAD+ EGF Firming Serum | ~84k units Nov 16–22 | Sofia (talking) |
+| medicube Body Care Set | $11.6M/30 days (#1 overall) | Sofia (talking) |
+| KKPeople Easy-Off bodysuit | ~37k units Nov 16–22 (#1 womenswear) | Luna (try-on) |
+| OEAK wireless jelly bra | ~27k units Nov 16–22 | Luna (keep modest) |
+| Comfrt Dreamer Blanket | $5.6M/30 days | Dre (gift for him/her) |
+| Jackery Explorer 1000 v2 power station | $5.7M/30 days | Dre (gadget/gift) |
+| epais Eyelash Growth Serum | top 4 Black Friday week | Sofia (no results claims!) |
+
+Beauty rule: AI person must NOT say "it cleared my skin / my lashes grew." Say what reviews
+and the brand say. Health/beauty claims get removed fastest.
